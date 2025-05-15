@@ -1,5 +1,5 @@
 # Device settings
-The Icicle package controls testing devices. For proper communication, your devices must have these settings.
+The Icicle package controls testing devices. Your devices must have these settings for proper communication
 
 | Model | baud rate | termination|
 | --- | ---| --- |
@@ -14,7 +14,7 @@ The Icicle package controls testing devices. For proper communication, your devi
 - DFROBOT DHT22 Temperature & Humidity Sensor v2
 - DFROBOT Ethernet Shield V3.0
 
-(This brand of ethernet shield or DHT required me to remove or replace a file locally for the arduino code to execute, but I forget what)
+NOTE: [This brand of ethernet shield](https://www.dfrobot.com/product-455.html) requires replacing a file on your computer to properly run Arduino code. 
 
 NOTE: To run the Arduino code, your model will
 likely need >2KB of SRAM, which the UNO R3 (most common model) does
