@@ -3,4 +3,4 @@
 - [[Getting Started]]
 - [[How to Use the GUI]]
 - [[F4T Thermal Chamber Monitoring]]
-- [[Tips, Bug Fixes, and Comments]]
+- [[Tips and Bug Fixes]]
