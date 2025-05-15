@@ -20,4 +20,4 @@ NOTE: To run the Arduino code, your model will
 likely need >2KB of SRAM, which the UNO R3 (most common model) does
 not provide. Most other boards fit this RAM requirement.
 
-![DHT, Arduino, and ethernet shield connections<img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/DEV/F4T_Monitoring/OSU_DHTtoArduino.jpeg"  
+<img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/DEV/F4T_Monitoring/OSU_DHTtoArduino.jpeg" alt="DHT, Arduino, and ethernet shield connections" height="150">
