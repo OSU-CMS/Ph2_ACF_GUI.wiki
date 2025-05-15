@@ -1,5 +1,5 @@
-# Device settings:
-Devices are controlled using the Icicle package. Please make sure your devices have the correct settings in order for proper communication.
+# Device settings
+The Icicle package controls testing devices. For proper communication, your devices must have these settings.
 
 | Model | baud rate | termination|
 | --- | ---| --- |
