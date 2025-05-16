@@ -1,1 +1,13 @@
-gui
+### Non-expert mode
+After logging in you will see status indicators for the database, HV, LV, FC7, Temp/Humidity.  If you are running locally, then the database indicator will be red.  If anything else is red you can click the "Refresh" button to attempt to reconnect all the devices.  If you are ready to test a module you should:
+1. Either manually (on a keyboard) enter an module id into the appropriate box and press "enter" on the keyboard or scan a QR code with your scanner (if you have one).
+2. (Optional) Choose "Quick Test" if you don't want to run the full suite of tests.
+3. Click the green "Go" button to start the tests.
+
+### Expert mode
+After logging in you will need to specify some hardware configurations.  
+1. Choose FC7 by click the "Use" button next to the appropriate FC7.
+2. If you are using the Peltier control you should click "Start Peltier", enter you temperature setting, click "Set Temperature", click "Turn on Peltier".
+3. Device configurations are set in `Gui/siteConfig.py`, you can click "Connect all devices" to connect HV and LV devices as well as your other devices if you have that set up. 
+4. Clicking "New" will open a window for running a new test.  You will choose which test(s) you would like to run and which type of module you are testing.  You will also need to enter the Module serial number, FMC number (L12 or L8), and FMC port number (0-3) in the provided fields.  Once you've done that, you can choose the power mode (direct or SLDO) and click "Next".  If you are manually controlling your HV and LV, a window will open asking if you want to continue.  Click "Yes" to open a new window for running test. 
+5. When the next window opens, click "Run" to begin the test(s).
