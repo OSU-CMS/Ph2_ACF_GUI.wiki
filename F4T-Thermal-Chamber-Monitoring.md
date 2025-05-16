@@ -21,7 +21,7 @@ not provide. Most other boards fit this RAM requirement.
 6. If temperature or humidity becomes too extreme, Arduino will shut off F4T and python code will email an alert to the code's alert_recipients.
 
 ## Transferring F4T Data Logs with TFTP
-The F4T Temperature Controller can transfer its data logs via USB, Samba, or Trivial File Transfer Protocol (TFTP). Here are steps to set up a TFTP server on your Linux machine and have the F4T automatically send data logs to the server. Note this tutorial does not use the commonly used xinetd daemon.
+This process was harder to implement than the above. The F4T Temperature Controller can transfer its data logs via USB, Samba, or Trivial File Transfer Protocol (TFTP). Here are steps to set up a TFTP server on your Linux machine and have the F4T automatically send data logs to the server. Note this tutorial does not use the commonly used xinetd daemon.
 ### Creating the Server
 1. On your hosting machine, install the `tftp-server` and `tftp` packages
 
