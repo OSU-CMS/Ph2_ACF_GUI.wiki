@@ -12,9 +12,7 @@ The Icicle package controls testing devices. Your devices must have these settin
 
 - Arduino MEGA 2560 R3
 - DFROBOT DHT22 Temperature & Humidity Sensor v2
-- DFROBOT Ethernet Shield V3.0
-
-NOTE: [This brand of ethernet shield](https://www.dfrobot.com/product-455.html) requires replacing a file on your computer to properly run Arduino code. 
+- [DFROBOT Ethernet Shield V3.0](https://www.dfrobot.com/product-455.html) - requires replacing a file on your computer to properly run Arduino code
 
 NOTE: To run the Arduino code, your model will
 likely need >2KB of SRAM, which the UNO R3 (most common model) does
