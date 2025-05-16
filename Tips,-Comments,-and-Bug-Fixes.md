@@ -72,7 +72,7 @@ run the command
 xhost +local:Docker
 ```
 ### FC7 Connection
-If your computer can't connect to your Fc7 when trying to run a test after a restart, try running
+After a restart, if your computer can ping your FC7 but not connect to it when trying to run a test, try running
 ```
 /opt/cactus/bin/controlhub_start
 ```
