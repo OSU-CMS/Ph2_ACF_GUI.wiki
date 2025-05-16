@@ -3,4 +3,4 @@
 - [Getting Started](Getting-Started)
 - [How to use the GUI](How-to-use-the-GUI)
 - [F4T Monitoring](F4T-Thermal-Chamber-Monitoring)
-- [Tips, Comments, and Bug Fixes](Tips, Comments, and Bug Fixes)
+- [Tips, Comments, and Bug Fixes](Tips,-Comments,-and-Bug-Fixes)
