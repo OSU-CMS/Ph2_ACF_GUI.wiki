@@ -1,6 +1,9 @@
-- [[Home]]
-- [[Hardware]]
-- [[Getting Started]]
-- [[How to Use the GUI]]
-- [[F4T Thermal Chamber Monitoring]]
-- [[Tips, Comments, and Bug Fixes]]
+# Main Section
+
+- [Home](Home)
+- [Getting Started](Getting-Started)
+
+## Subsection
+
+- [Installation](Installation)
+- [Configuration](Configuration)
