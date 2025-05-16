@@ -19,7 +19,9 @@ temp_chamber_resource = "TCPIP::<ip_address>::SOCKET"
 ```
 where ip_address is the ip address of your thermal chamber which can be obtained through the settings menu on the f4t controller on the thermal chamber. This will allow you to select your thermal profile from the GUI and to stop the running of the profile from the GUI as well. A thermal profile must be loaded on the thermal chamber prior to using it with the GUI. 
 ## Monitoring
-To monitor the temperature and humidity during cycles, we use a DHT22 sensor connected to an Arduino that sends data to a computer which logs the data and updates a plot on a webpage.
+To monitor the temperature and humidity during cycles, we use a DHT22 sensor connected to an Arduino that sends data to a computer which logs the data and updates a plot on a webpage. The setup follows [UIC’s process](https://github.com/KalibMcEuen/UICThermalChamber).
+### Ohio State Hardware
+This is the monitoring hardware used at OSU, though other devices will also work.
 - Arduino MEGA 2560 R3
 - DFROBOT DHT22 Temperature & Humidity Sensor v2
 - [DFROBOT Ethernet Shield V3.0](https://www.dfrobot.com/product-455.html) - requires replacing a file on your computer to properly run Arduino code
