@@ -71,8 +71,10 @@ run the command
 ```
 xhost +local:Docker
 ```
-### FC7 Connection
-After a restart, if your computer can ping your FC7 but not connect to it when trying to run a test, try running
+### Controlhub
+If you see this error (usually after restart)
+![controlhub error](https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/what's-up-documentation/Gui/icons/controlhub.png)
+Run this command
 ```
 /opt/cactus/bin/controlhub_start
 ```
