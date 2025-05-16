@@ -10,6 +10,70 @@ Pull the latest changes while inside the Ph2_ACF_GUI directory:
 git submodule update --recursive --remote
 git pull --recurse-submodules
 ```
+# Docker
+First, install docker on your machine, which is an involved process you'll need to look up. A tutorial for AlmaLinux machines is below.
+
+After installing docker to your system make sure that you have enabled the docker service. To check the status of the docker service, you can run: 
+```
+sudo systemctl status docker
+```
+To enable the service run: 
+```
+sudo systemctl enable --now docker
+```
+Also ensure that your user has been added to the docker user group so that docker can be ran without the use of root privileges. You can check this by running:
+```
+id $USER
+```
+This should show docker listed in your groups. 
+To add a user to a group, run 
+```
+sudo usermod -aG docker $USER
+```
+Start the docker container:
+```
+cd Ph2_ACF_GUI
+bash run_Docker.sh
+```
+At this point the GUI should be open and ready to use. On the login screen you can use either of the following usernames to log in locally (bypassing connection to the database).
+
+For non-expert mode:    username = `local`
+
+For expert mode:        username = `localexpert`
+
+## Installing Docker on Alma Linux 
+RHEL insists that users of Alma use a program called podman. They claim that podman is a drop in replacement for docker, however, this does not seem to be the case. As such, there are special instructions that need to be followed in order to run "normal" docker. You can run the following commands to remove podman and install docker. Instructions for this process were obtained [here](https://www.liquidweb.com/kb/install-docker-on-linux-almalinux/). 
+
+1. Update system
+```
+sudo dnf --refresh update
+sudo dnf upgrade
+```
+2. Install yum-utils so we can add the repository that contains docker
+```
+sudo dnf install yum-utils
+```
+3. Add the docker repository 
+```
+sudo yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo
+```
+4. Install necessary docker packages
+```
+sudo dnf install docker-ce docker-ce-cli containerd.io docker-compose-plugin
+```
+5. Enable and start docker service
+```
+sudo systemctl enable --now docker
+```
+6. Add user to docker user group to enable to the use of docker 
+```
+sudo usermod -aG docker $USER
+```
+7. Reboot for user group to take affect
+```
+reboot
+```
+
 # Hardware Configurations
 ```
 cd Ph2_ACF_GUI/Gui
