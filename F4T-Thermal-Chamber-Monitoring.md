@@ -70,3 +70,5 @@ This process was harder to implement than the above. The F4T Temperature Control
    Remote IP Address: TFTP Server host's IPv4 (same as Remote Host Name)
 
 4. You can test your setup with "Transfer Files Now By" section and selecting "TFTP"
+
+* If the GUI doesn't launch and an error stating a QT plugin could not be used even though it was found, reboot your computer. This seems to be an issue with the QT framework that the GUI is written with and we have yet to determine a fix. 
