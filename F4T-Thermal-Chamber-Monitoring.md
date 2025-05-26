@@ -2,7 +2,7 @@
 Alternative to the TFTP process below, the F4T temperature and humidity can be monitored by a DHT sensor connected to an Arduino using the [F4T Monitoring](./F4T_Monitoring/) folder. The arduino code and overall premise is based on [UIC's repo](https://github.com/KalibMcEuen/UICThermalChamber).
 
 ### Instructions
-1. Connect DHT sensor to Arduino. [OSU_DHTtoArduino.jpeg](./F4T_Monitoring/OSU_DHTtoArduino.jpeg) depicts OSU's connection scheme.
+1. Connect DHT sensor to Arduino. [OSU_DHTtoArduino.jpeg](https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/DEV/F4T_Monitoring/OSU_DHTtoArduino.jpeg) depicts OSU's connection scheme.
 2. Upload [ModbusCommands.ino](./F4T_Monitoring/ModbusCommands/ModbusCommands.ino) to Arduino and turn it on. Check that is able to connect to F4T. Note IP address configured by DHCP from serial output.
 3. To communicate with computer via ethernet, our Arduino needed a separate ethernet shield.
 4. Run [F4TMonitor.py](./F4T_Monitoring/F4TMonitor.py) on a computer. Check Arduino IP address is correct and that connection is established.
