@@ -4,7 +4,7 @@ After logging in you will see status indicators for the database, HV, LV, FC7, T
 2. (Optional) Choose "Quick Test" if you don't want to run the full suite of tests.
 3. Click the green "Go" button to start the tests.
 
-<img src="https://github.com/a2ronmeade/images/blob/main/Ph2GUI1%20(1).png" alt="Simplified GUI screenshot" height="800">
+<img src="https://github.com/a2ronmeade/images/blob/main/Ph2GUI1%20(1).png" alt="Simplified GUI screenshot">
 
 ### Expert Mode
 After logging in you will need to specify some hardware configurations.  
