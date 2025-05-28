@@ -20,7 +20,7 @@ After logging in you will need to specify some hardware configurations.
 
 <img src="https://github.com/a2ronmeade/images/blob/main/Ph2GUI1%20(1).png" alt=" entering module information in expert mode GUI">
 
-Shown below are two examples of how the module data should look after the serial number, FMC number, and FMC port number are provided. These examples are shown with modules SH0012, and RH0104. As can be seen, the rest of the information is auto-filled once the serial, FMC, and FMC port numbers are provided. 
+Shown below are two examples of how the module data should look after the serial number, FMC number, and FMC port number are provided. The test selected for these examples is TFPX_Assembly_QC. These examples are shown with modules SH0012, and RH0104. As can be seen, the rest of the information is auto-filled once the serial, FMC, and FMC port numbers are provided. 
 
 SH0012:
 
