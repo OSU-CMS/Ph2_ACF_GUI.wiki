@@ -21,11 +21,13 @@ After logging in you will see status indicators for the database, HV, LV, FC7, T
 
 # Expert Mode
 
-## Home
+### Home
 <img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/what's-up-documentation/Gui/icons/expert%20home.png" alt="expert mode GUI screenshot">
 
-## Start Window
+### Start Window
 After clicking "New" on the expert home screen, this window will appear. View [this diagram](Hardware#Nanochamber) for hardware names.
+
+<img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/what's-up-documentation/Gui/icons/startwindow.png" alt="start window">
 
 5. Clicking "New" will open a window for running a new test.  You will choose which test(s) you would like to run and which type of module you are testing.  You will also need to enter the Module serial number, FMC number (L12 or L8), and FMC port number (0-3) in the provided fields.  Once you've done that, you can choose the power mode (direct or SLDO) and click "Next".  If you are manually controlling your HV and LV, a window will open asking if you want to continue.  Click "Yes" to open a new window for running test. 
 6. When the next window opens, click "Run" to begin the test(s).
