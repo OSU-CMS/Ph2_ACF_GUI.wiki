@@ -35,11 +35,7 @@ Start the docker container:
 cd Ph2_ACF_GUI
 bash run_Docker.sh
 ```
-At this point the GUI should be open and ready to use. On the login screen you can use either of the following usernames to log in locally (bypassing connection to the database).
-
-For non-expert mode:    username = `local`
-
-For expert mode:        username = `localexpert`
+At this point the GUI should be open and ready to use.
 
 ## Installing Docker on Alma Linux 
 RHEL insists that users of Alma use a program called podman. They claim that podman is a drop in replacement for docker, however, this does not seem to be the case. As such, there are special instructions that need to be followed in order to run "normal" docker. You can run the following commands to remove podman and install docker. Instructions for this process were obtained [here](https://www.liquidweb.com/kb/install-docker-on-linux-almalinux/). 
