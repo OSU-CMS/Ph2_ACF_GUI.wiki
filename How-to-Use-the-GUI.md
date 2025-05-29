@@ -1,4 +1,8 @@
 # Login Screen
+When you launch the GUI, this screen will appear. You can log in with your Panthera credentials to upload results to Panthera. To bypass Panthera log in, you can enter
+`local` for non-expert testing
+`localexpert` for expert testing
+
 <img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/what's-up-documentation/Gui/icons/Login%20Screen.png" alt="Simplified GUI screenshot" height="500">
 
 
