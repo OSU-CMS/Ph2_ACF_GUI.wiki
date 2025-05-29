@@ -26,7 +26,7 @@ After logging in you will see status indicators for the database, HV, LV, FC7, T
 5. Clicking "New" will open a window for running a new test.  You will choose which test(s) you would like to run and which type of module you are testing.  You will also need to enter the Module serial number, FMC number (L12 or L8), and FMC port number (0-3) in the provided fields.  Once you've done that, you can choose the power mode (direct or SLDO) and click "Next".  If you are manually controlling your HV and LV, a window will open asking if you want to continue.  Click "Yes" to open a new window for running test. 
 6. When the next window opens, click "Run" to begin the test(s).
 
-<img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/more-documentation/Gui/icons/empty%20run%20window.png" alt=" entering module information in expert mode GUI">
+<img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/more-documentation/Gui/icons/info%20window.png" alt=" entering module information in expert mode GUI">
 
 Shown below are two examples of how the module data should look after the serial number, FMC number, and FMC port number are provided. The test selected for these examples is TFPX_Assembly_QC. These examples are shown with modules SH0012, and RH0104. As can be seen, the rest of the information, including the Type and HDI Version, is auto-filled once the serial, FMC, and FMC port numbers are provided. 
 
