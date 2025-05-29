@@ -20,11 +20,6 @@ After logging in you will see status indicators for the database, HV, LV, FC7, T
 <img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/more-documentation/Gui/icons/simpleGUIforwiki.png" alt="Simplified GUI screenshot">
 
 # Expert Mode
-After logging in, you will need to specify some hardware configurations.  
-1. Choose FC7 by click the "Use" button next to the appropriate FC7.
-2. If you are using the Peltier control you should click "Start Peltier", enter you temperature setting, click "Set Temperature", click "Turn on Peltier".
-3. If you would like to use arduino monitoring, make sure the check box "Use Arduino Monitoring" is selected, and then click "Use" next to the appropriate arduino.
-4. Device configurations are set in `Gui/siteConfig.py`, you can click "Connect all devices" to connect HV and LV devices as well as your other devices if you have that set up. 
 
 <img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/what's-up-documentation/Gui/icons/expert%20home.png" alt="expert mode GUI screenshot">
 
