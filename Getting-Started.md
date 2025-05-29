@@ -75,6 +75,9 @@ reboot
 cd Ph2_ACF_GUI/Gui
 ```
 Open the file siteConfig.py in your favorite text editor and go to the "Icicle variables" section.  Here you can specify which JSON file you are currently using, set the FC7 ips, and set up the cable mapping (simplified only).
+The chosen JSON file is specified in line 61 of SiteConfig.py:
+
+with open('jsonFiles/instruments_osu_adcboardsldo.json', 'r') as file:
 
 In the JSON file, you can set the model of LV/HV devices, specify USB ports, etc. You should only include instruments that you have connected. For example, if you do not have a relay board or a digital multimeter, you should not list those in the JSON.
 
