@@ -1,5 +1,5 @@
-#Login Screen
-<img src="https://github.com/a2ronmeade/images/blob/main/Ph2GUI1%20(4).png" alt="Simplified GUI screenshot">
+# Login Screen
+<img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/what's-up-documentation/Gui/icons/Login%20Screen.png" alt="Simplified GUI screenshot">
 
 
 
