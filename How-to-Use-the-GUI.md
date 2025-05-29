@@ -1,5 +1,5 @@
 # Login Screen
-<img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/what's-up-documentation/Gui/icons/Login%20Screen.png" alt="Simplified GUI screenshot">
+<img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/what's-up-documentation/Gui/icons/Login%20Screen.png" alt="Simplified GUI screenshot" height="500">
 
 
 
