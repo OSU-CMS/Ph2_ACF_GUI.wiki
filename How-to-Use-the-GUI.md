@@ -29,7 +29,7 @@ After logging in you will see status indicators for the database, HV, LV, FC7, T
 
 <img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/what's-up-documentation/Gui/icons/expert%20home.png" alt="expert mode GUI screenshot">
 
-### Start Window
+### Test Selection Window
 After clicking "New" on the expert home screen, this window will appear. Here is a [diagram](Hardware#Nanochamber) of the hardware.
 
 1. Select a test or test sequence to run
@@ -38,6 +38,6 @@ After clicking "New" on the expert home screen, this window will appear. Here is
 
 <img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/what's-up-documentation/Gui/icons/startwindow.png" alt="start window">
 
-### Run Window
+# Test Window
 
 
