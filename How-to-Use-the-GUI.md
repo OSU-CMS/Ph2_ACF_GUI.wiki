@@ -36,7 +36,7 @@ After clicking "New" on the expert home screen, the test selection window will a
 2. Enter module names and specifications
 2. Click "Next"
 
-<img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/what's-up-documentation/Gui/icons/startwindow.png" alt="start window">
+<img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/what's-up-documentation/Gui/icons/start%20window.png" alt="start window">
 
 # Test Window
 
