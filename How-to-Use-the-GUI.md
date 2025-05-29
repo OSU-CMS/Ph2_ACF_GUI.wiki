@@ -7,7 +7,7 @@ When you launch the GUI, this screen will appear. You can log in with your Panth
 
 with no password.
 
-<img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/what's-up-documentation/Gui/icons/Login%20Screen.png" alt="Simplified GUI screenshot" height="500">
+<img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/more-documentation/Gui/icons/simpleGUIforwiki.png" alt="Simplified GUI screenshot" height="500">
 
 
 
