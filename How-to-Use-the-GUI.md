@@ -1,11 +1,9 @@
-#Login Screen
-
-<img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/what's-up-documentation/Gui/icons/Login%20Screen.png" alt="Login Screen>
+#Launch Window
 
 
 # Non-Expert Mode
 After logging in you will see status indicators for the database, HV, LV, FC7, Temp/Humidity.  If you are running locally, then the database indicator will be red.  If anything else is red you can click the "Refresh" button to attempt to reconnect all the devices.  If you are ready to test a module you should:
-1. Either manually (on a keyboard) enter an module id into the appropriate box and press "enter" on the keyboard or scan a QR code with your scanner (if you have one).
+1. Either manually (on a keyboard) enter an module id into the "Serial Number" box and press "enter" on the keyboard or scan a QR code with your scanner (if you have one).
 2. (Optional) Choose "Quick Test" if you don't want to run the full suite of tests.
 3. Click the green "Go" button to start the tests.
 
