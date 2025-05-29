@@ -1,4 +1,6 @@
-#Launch Window
+#Login Screen
+<img src="https://github.com/a2ronmeade/images/blob/main/Ph2GUI1%20(4).png" alt="Simplified GUI screenshot">
+
 
 
 # Non-Expert Mode
