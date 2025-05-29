@@ -32,7 +32,7 @@ After logging in you will see status indicators for the database, HV, LV, FC7, T
 ### Test Selection Window
 After clicking "New" on the expert home screen, the test selection window will appear. Here is a hardware labeling [diagram](Hardware#Nanochamber).
 
-1. Select a test or test sequence to run
+1. Select a test or test sequence
 2. Enter module names and specifications
 2. Click "Next"
 
