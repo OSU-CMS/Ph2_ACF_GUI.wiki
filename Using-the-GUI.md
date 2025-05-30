@@ -43,5 +43,3 @@ After clicking "New" on the expert home screen, the test selection window will a
 2. Click "Upload Results" to upload test results to Panthera
 
 <img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/what's-up-documentation/Gui/icons/run%20window.png" alt="start window">
-
-
