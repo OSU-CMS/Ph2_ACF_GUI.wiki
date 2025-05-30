@@ -1,4 +1,4 @@
-## Monitoring F4T with DHT
+# Monitoring F4T with DHT
 Alternative to the TFTP process below, the F4T temperature and humidity can be monitored by a DHT sensor connected to an Arduino using the [F4T Monitoring](./F4T_Monitoring/) folder. The arduino code and overall premise is based on [UIC's repo](https://github.com/KalibMcEuen/UICThermalChamber).
 
 ### Instructions
@@ -9,7 +9,7 @@ Alternative to the TFTP process below, the F4T temperature and humidity can be m
 5. Connect to website outputed in python terminal to view data. Computer logs data in a .csv file.
 6. If temperature or humidity becomes too extreme, Arduino will shut off F4T and python code will email an alert to the code's alert_recipients.
 
-## Transferring F4T Data Logs with TFTP
+# Transferring F4T Data Logs with TFTP
 This process was harder to implement than the above. The F4T Temperature Controller can transfer its data logs via USB, Samba, or Trivial File Transfer Protocol (TFTP). Here are steps to set up a TFTP server on your Linux machine and have the F4T automatically send data logs to the server. Note this tutorial does not use the commonly used xinetd daemon.
 ### Creating the Server
 1. On your hosting machine, install the `tftp-server` and `tftp` packages
