@@ -1,7 +1,7 @@
 - [Home](Home)
 - [Hardware](Hardware)
 - [Getting Started](Getting-Started)
-  - [Docker](Getting-Started#Clone-the-Repository)
+  - [Clone the Repository](Getting-Started#Clone-the-Repository)
   - [Docker](Getting-Started#Docker)
   - [Hardware Configurations](Getting-Started#Hardware-Configurations)
 - [Using the GUI](Using-the-GUI)
