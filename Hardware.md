@@ -1,4 +1,4 @@
-# Device settings
+# Device Settings
 The Icicle package controls testing devices. Your devices must have these settings for proper communication
 
 | Model | baud rate | termination|
@@ -11,7 +11,7 @@ The Icicle package controls testing devices. Your devices must have these settin
 # Cold Box
 The GUI embeds the Tessie webpage in the expert mode window, but the default page is too detailed for this view. A simplified HTML file, Gui/Assets/guiOSU.html, was created and must be uploaded to the Raspberry Pi in your coldbox at ~/tessie/node/test1/public/
 
-# Nanochamber
+# Nano Chamber
 <img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/what's-up-documentation/Gui/icons/nanochamber.png" alt="nanochamber">
 
 # F4T Thermal Chamber
