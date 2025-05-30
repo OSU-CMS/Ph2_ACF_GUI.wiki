@@ -21,15 +21,15 @@ After logging in you will see status indicators for the database, HV, LV, FC7, T
 
 # Expert Mode
 
-### Home
+## Home
 1. Select fc7's
 2. Click "Connect all devices"
 3. Ensure Arduino information is correct
 4. Click "New" to start a new test
 
-<img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/what's-up-documentation/Gui/icons/experthome.png" alt="expert mode GUI screenshot">
+<img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/what's-up-documentation/Gui/icons/expert%20home.png" alt="expert mode GUI screenshot">
 
-### Test Selection Window
+## Test Selection Window
 After clicking "New" on the expert home screen, the test selection window will appear. Here is a hardware labeling [diagram](Hardware#Nanochamber).
 
 1. Select a test or test sequence
@@ -39,5 +39,7 @@ After clicking "New" on the expert home screen, the test selection window will a
 <img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/what's-up-documentation/Gui/icons/start%20window.png" alt="start window">
 
 # Test Window
+
+<img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/what's-up-documentation/Gui/icons/run%20window.png" alt="start window">
 
 
