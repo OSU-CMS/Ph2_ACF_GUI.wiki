@@ -1,8 +1,3 @@
-# Notes on Contributing
-If you would like to contribute, and you are not at Ohio State there are a few things to keep in mind: 
-1. This software uses Python 3.9 and is designed to work in an Alma Linux 9 environment.  If using the docker image in dev mode, this should be satisfied.  We are happy to give more detailed instructions for anyone interested.
-2. Please ensure that you have tested your code with a module installed or if you do not have a module, that you ensure the GUI launches before making a pull request.
-
 # Udev Rules
 Give a permanent name to devices plugged into the computer so you don't have to change the port path (e.g. /dev/ttyUSB#) on reboot or replug. This tutorial uses Almalinux 9.5.
 1. Access or create a .rules file in /etc/udev/rules.d/
@@ -79,3 +74,8 @@ If you see this error (usually after restart)
 Run this command `/opt/cactus/bin/controlhub_start`
 ### Qt Plugin
 If the GUI doens't launch and an error stating a QT plugin could not be used even though it was found, reboot your computer. This seems to be an issue with the QT framework that the GUI is written with and we have yet to determine a fix.
+
+# Notes on Contributing
+If you would like to contribute, and you are not at Ohio State there are a few things to keep in mind: 
+1. This software uses Python 3.9 and is designed to work in an Alma Linux 9 environment.  If using the docker image in dev mode, this should be satisfied.  We are happy to give more detailed instructions for anyone interested.
+2. Please ensure that you have tested your code with a module installed or if you do not have a module, that you ensure the GUI launches before making a pull request.
