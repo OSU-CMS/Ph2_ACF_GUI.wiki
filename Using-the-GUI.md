@@ -7,7 +7,7 @@ When you launch the GUI, this screen will appear. You can log in with your Panth
 
 with no password.
 
-<img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/more-documentation/Gui/icons/Login%20Screen.png" alt="Simplified GUI screenshot" height="500">
+<img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/more-documentation/Gui/icons/Login%20Screen.png" alt="Login screen" height="500">
 
 
 
@@ -42,4 +42,4 @@ After clicking "New" on the expert home screen, the test selection window will a
 1. Click "Run" to run tests
 2. Click "Upload Results" to upload test results to Panthera
 
-<img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/what's-up-documentation/Gui/icons/run%20window.png" alt="start window">
+<img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/what's-up-documentation/Gui/icons/run%20window.png" alt="run window">
