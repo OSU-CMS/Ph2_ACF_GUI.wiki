@@ -79,6 +79,8 @@ The chosen JSON file is specified in line 61 of SiteConfig.py:
 
 with open('jsonFiles/instruments_osu_adcboardsldo.json', 'r') as file:
 
+^ In this example, the selected JSON is instruments_osu_adcboardsldo.json, but this should be changed to whatever JSON file you require.
+
 In the JSON file, you can set the model of LV/HV devices, specify USB ports, etc. You should only include instruments that you have connected. For example, if you do not have a relay board or a digital multimeter, you should not list those in the JSON.
 
 > [!TIP]
