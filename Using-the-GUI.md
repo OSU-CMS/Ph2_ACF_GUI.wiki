@@ -17,7 +17,7 @@ After logging in you will see status indicators for the database, HV, LV, FC7, T
 2. (Optional) Choose "Quick Test" if you don't want to run the full suite of tests.
 3. Click the green "Go" button to start tests and open [Test Window](Using-the-GUI#Test-Window).
 
-<img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/more-documentation/Gui/icons/simpleGUIforwiki.png" alt="Simplified GUI screenshot">
+<img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/DEV/Gui/icons/simpleGUIforwiki.png" alt="Simplified GUI screenshot">
 
 # Expert Mode
 
@@ -27,7 +27,7 @@ After logging in you will see status indicators for the database, HV, LV, FC7, T
 3. Ensure Arduino information is correct
 4. Click "New" to start a new test
 
-<img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/what's-up-documentation/Gui/icons/expert%20home.png" alt="expert mode GUI screenshot">
+<img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/DEV/Gui/icons/expert%20home.png" alt="expert mode GUI screenshot">
 
 ## Test Selection Window
 After clicking "New" on the expert home screen, the test selection window will appear. Here is a hardware labeling [diagram](Hardware#Nanochamber).
@@ -36,10 +36,10 @@ After clicking "New" on the expert home screen, the test selection window will a
 2. Enter module names and specifications
 2. Click "Next"
 
-<img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/what's-up-documentation/Gui/icons/start%20window.png" alt="start window">
+<img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/DEV/Gui/icons/start%20window.png" alt="start window">
 
 # Test Window
 1. Click "Run" to run tests
 2. Click "Upload Results" to upload test results to Panthera
 
-<img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/what's-up-documentation/Gui/icons/run%20window.png" alt="run window">
+<img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/DEV/Gui/icons/run%20window.png" alt="run window">
