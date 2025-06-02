@@ -93,11 +93,11 @@ For every instrument you wish to connect, you must make a separate entry in the 
 
 The next section in the JSON is titled 'channels_dict.' This category is responsible for linking your power supply channels to the GUI. For each LV/HV pair, you need one entry in this section. For each entry, you need to specify the LV and the HV contained in it. To do this, you set up the dictionary with two keys, one for your LV and the other for the corresponding HV. You then associate that with an 'instrument' and a 'channel.' The 'instrument' tag corresponds to the physical instrument listed in 'instrument_dict.' For example, the LV in our instrument dict is titled "lv_1," so we name our instrument in 'channels_dict' "lv_1." The channel then corresponds the which specific channel on that instrument you are interested in using.
 
-<img width="325" alt="json_relaysldo" src="https://github.com/user-attachments/assets/2a477026-1e4d-4e2f-b506-2595541603cd">
+<img width="325" alt="json_relaysldo" src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/more-documentation/Gui/icons/jsonrelaysldo.png">
 
 Now, to set up multile LV power supplies, you can simply create another entry in 'instrument_dict' for your new instrument. Next, you must update the channels_dict section with this new power supply. You will need to create a second entry with the new LV power supply. Each key in channels_dict should be an integer, indexed at 0, as shown below. The trick here is that you still need a LV/HV pair, so you can simply reuse the HV power supply you entered before. Below is an example of this JSON fully written out.
 
-<img width="332" alt="json_twoLV" src="https://github.com/user-attachments/assets/46e71d44-8cc5-4487-b151-7e7663755777">
+<img width="332" alt="json_twoLV" src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/more-documentation/Gui/icons/json_2LV.png">
 
 In Gui/jsonFiles, there are example files written that may be modified to suit your purposes.
 
