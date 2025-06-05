@@ -23,7 +23,7 @@ After logging in you will see status indicators for the database, HV, LV, FC7, T
 
 ## Home
 1. Select fc7's
-2. Ensure Arduino information is correct
+2. Ensure Arduino information is correct and click "Use" on the selected Arduino
 3. Click "Connect all devices"
 4. Click "New" to start a new test
 
