@@ -23,8 +23,8 @@ After logging in you will see status indicators for the database, HV, LV, FC7, T
 
 ## Home
 1. Select fc7's
-2. Click "Connect all devices"
-3. Ensure Arduino information is correct
+2. Ensure Arduino information is correct
+3. Click "Connect all devices"
 4. Click "New" to start a new test
 
 <img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/DEV/Gui/icons/expert%20home.png" alt="expert mode GUI screenshot">
