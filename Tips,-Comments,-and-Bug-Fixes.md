@@ -69,7 +69,7 @@ xhost +local:Docker
 ### Controlhub
 If you see this error (usually after restart)
 
-<img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/what's-up-documentation/Gui/icons/controlhub.png" height=600 />
+<img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/DEV/Gui/icons/controlhub.png" height=600 />
 
 Run this command `/opt/cactus/bin/controlhub_start`
 ### Qt Plugin
