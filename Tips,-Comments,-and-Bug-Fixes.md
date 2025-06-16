@@ -76,16 +76,15 @@ Run this command `/opt/cactus/bin/controlhub_start`
 ### SSH on Windows 
 Sometimes the GUI does not launch correctly over windows and gives this instead: ` ImportError: Cannot load backend 'Qt5Agg' which requires the 'qt' interactive framework, as 'headless' is currently running `
 
-
-To fix this, run vcXsrv with multiple windows, start no client, and selected Clipboard, Primary selection, and Native opengl. Then, open a terminal and run the command 
+This occurs when a display environment cannot be detected. To fix this, run vcXsrv with multiple windows, start no client, and selected Clipboard, Primary selection, and Native opengl. Then, open a terminal and run the command: 
 ``` 
 $env:DISPLAY="localhost:0.0"
 ``` 
-You can then SSH into the host, run the command 
+You can then SSH into the host, run the command: 
 ``` 
 echo $DISPLAY
 ``` 
-Which should return "localhost:12.0" or something similar. This should then fix the "headless" issue.
+Which should return `"localhost:12.0"` or something similar. The GUI should then be able to be opened.
 
 
 ### Qt Plugin
