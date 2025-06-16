@@ -76,13 +76,13 @@ Run this command `/opt/cactus/bin/controlhub_start`
 ### SSH on Windows 
 Sometimes the GUI does not launch correctly over windows and gives this instead: here
 To fix this, run vcXsrv with multiple windows, start no client, and selected Clipboard, Primary selection, and Native opengl. Then, open a terminal and run the command 
-
+``` 
 $env:DISPLAY="localhost:0.0"
-
+``` 
 You can then SSH into the host, run the command 
-
+``` 
 echo $DISPLAY
-
+``` 
 Which should return "localhost:12.0" or something similar. This should then fix the "headless" issue.
 
 
