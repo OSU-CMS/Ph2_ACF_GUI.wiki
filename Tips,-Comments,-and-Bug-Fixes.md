@@ -72,6 +72,20 @@ If you see this error (usually after restart)
 <img src="https://github.com/OSU-CMS/Ph2_ACF_GUI/blob/DEV/Gui/icons/controlhub.png" height=600 />
 
 Run this command `/opt/cactus/bin/controlhub_start`
+
+### SSH on Windows 
+Sometimes the GUI does not launch correctly over windows and gives this instead: here
+To fix this, run vcXsrv with multiple windows, start no client, and selected Clipboard, Primary selection, and Native opengl. Then, open a terminal and run the command 
+
+$env:DISPLAY="localhost:0.0"
+
+You can then SSH into the host, run the command 
+
+echo $DISPLAY
+
+Which should return "localhost:12.0" or something similar. This should then fix the "headless" issue.
+
+
 ### Qt Plugin
 If the GUI doesn't launch and an error stating a QT plugin could not be used even though it was found, reboot your computer. This seems to be an issue with the QT framework that the GUI is written with and we have yet to determine a fix.
 
