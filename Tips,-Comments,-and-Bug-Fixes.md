@@ -1,6 +1,6 @@
 # Udev Rules
 Give a permanent name to devices plugged into the computer so you don't have to change the port path (e.g. /dev/ttyUSB#) on reboot or replug. This tutorial uses Almalinux 9.5.
-1. Access or create a .rules file in /etc/udev/rules.d/
+1. Access or create a rules file in /etc/udev/rules.d/. Udev rules are loaded in alphanumeric order based off of the file name. To ensure that your udev rules are loaded last and therefore not overwritten name your file starting with a letter (ie. tfpx.rules). 
 2. Find the port path for your device (e.g. /dev/ttyUSB#). portFinder.sh in this repository gives a list of all port paths and device names connected to the computer
 3. Run `udevadm info -a -n #your port path here#` to get device match keys
 4. Find match key(s) unique to the device, ideally one that has real-life meaning like a brand/model name so it's recognizeable and won't change on reboot/replug/etc. Other good match keys are ATTRS{id/product} and ATTRS{id/vendor}. For our device, we used the match key DRIVERS.
