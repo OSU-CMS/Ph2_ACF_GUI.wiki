@@ -16,7 +16,7 @@
 - [F4T Monitoring](F4T-Thermal-Chamber-Monitoring)
   - [DHT + Arduino](F4T-Thermal-Chamber-Monitoring#Monitoring-F4T-with-DHT)
   - [TFTP](F4T-Thermal-Chamber-Monitoring#Transferring-F4T-Data-Logs-with-TFTP)
-- [Automatic Module Channel Configuration](Automatic-Module-Channel-Configuration)
+- [Automatic Module Channel Configuration](Automatic-Module%E2%80%90Channel-Configuration)
 - [Tips, Comments, and Bug Fixes](Tips,-Comments,-and-Bug-Fixes)
   - [Udev Rules](Tips,-Comments,-and-Bug-Fixes#Udev-Rules)
   - [Cold Box](Tips,-Comments,-and-Bug-Fixes#Cold-Box-Device-References)
