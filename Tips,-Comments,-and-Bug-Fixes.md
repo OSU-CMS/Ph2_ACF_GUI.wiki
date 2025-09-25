@@ -59,9 +59,6 @@ Adding the following line:
 options snd-usb-audio index=3
 ```
 
-# Automatic Module Channel Configuration
-Text here
-
 # Bug Fixes
 ### Docker
 If you can't launch the docker with error: Invalid MIT-MAGIC-COOKIE-1 keyqt.qpa.xcb: could not connect to display :0
