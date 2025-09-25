@@ -19,5 +19,6 @@
 - [Tips, Comments, and Bug Fixes](Tips,-Comments,-and-Bug-Fixes)
   - [Udev Rules](Tips,-Comments,-and-Bug-Fixes#Udev-Rules)
   - [Cold Box](Tips,-Comments,-and-Bug-Fixes#Cold-Box-Device-References)
+  - [Automatic Module-Channel Configuration](Automatic-Module-Channel-Configuration)
   - [Bug Fixes](Tips,-Comments,-and-Bug-Fixes#Bug-Fixes)
   - [Notes on Contributing](Tips,-Comments,-and-Bug-Fixes#Notes-on-Contributing)
