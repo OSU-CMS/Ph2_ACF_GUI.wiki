@@ -77,7 +77,7 @@ Run this command `/opt/cactus/bin/controlhub_start`
 ### SSH on Windows 
 Sometimes the GUI does not launch correctly over windows and gives this instead: ` ImportError: Cannot load backend 'Qt5Agg' which requires the 'qt' interactive framework, as 'headless' is currently running `
 
-This occurs when a display environment cannot be detected. To fix this, run vcXsrv with multiple windows, start no client, and selected Clipboard, Primary selection, and Native opengl. Then, open a terminal and run the command: 
+This occurs when a display environment cannot be detected. To fix this, make sure you are running Xlaunch with multiple windows, start no client, and selected Clipboard, Primary selection, and Native opengl. Then, open a terminal and run the command: 
 ``` 
 $env:DISPLAY="localhost:0.0"
 ``` 
